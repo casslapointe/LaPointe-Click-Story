@@ -1,0 +1,75 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 6vh 9vw;
+    background-image: url("images/Untitled\ Design.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #FEFBEA;
+}
+
+.choices {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    place-items: center;
+}
+
+a {
+    color: #e2e4d7;
+}
+
+a:visited {
+  color: #e2e4d7;
+}
+
+h1 {
+    font-family:"Copperplate";
+    font-size: 5vw;
+    margin: 4vh 4vw;
+    color: #0f1009;
+    background-color: #FEFBEA80;
+    background-color-oo
+}
+
+h2 {
+    margin: 2vh 6vw
+}
+
+h3 {
+    font-family: "Papyrus";
+}
+
+img {
+    max-width: 45vw;
+    max-height: 45vh;
+}
+
+.alloptions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.note {
+    padding: 8vh 8vw;
+    background-color: #FEFBEA;
+    color: #013220;
+}
+
+p {
+    font-size: 4vh;
+    color: #0f1009;
+}
+
+.choices:hover {
+    background-color: #88a75e;
+    transform: translateY(-2px);
+}
